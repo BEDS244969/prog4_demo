@@ -1,2 +1,2 @@
 # prog4_demo
-git session
+git session lab4 demo
